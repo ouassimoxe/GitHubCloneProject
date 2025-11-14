@@ -1,0 +1,501 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Magasin du Futur 2050-2060</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            overflow: hidden;
+        }
+
+        .presentation {
+            width: 100vw;
+            height: 100vh;
+            position: relative;
+        }
+
+        .slide {
+            width: 100%;
+            height: 100%;
+            display: none;
+            padding: 60px;
+            background: white;
+            position: absolute;
+            top: 0;
+            left: 0;
+            animation: slideIn 0.5s ease-in-out;
+        }
+
+        .slide.active {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+        }
+
+        @keyframes slideIn {
+            from {
+                opacity: 0;
+                transform: translateX(100px);
+            }
+            to {
+                opacity: 1;
+                transform: translateX(0);
+            }
+        }
+
+        .slide-title {
+            font-size: 48px;
+            color: #667eea;
+            margin-bottom: 30px;
+            font-weight: bold;
+            text-align: center;
+        }
+
+        .slide-subtitle {
+            font-size: 28px;
+            color: #764ba2;
+            margin-bottom: 40px;
+            text-align: center;
+        }
+
+        .slide-content {
+            font-size: 22px;
+            line-height: 1.8;
+            color: #333;
+        }
+
+        .slide-content ul {
+            list-style: none;
+            padding-left: 0;
+        }
+
+        .slide-content li {
+            margin-bottom: 20px;
+            padding-left: 40px;
+            position: relative;
+        }
+
+        .slide-content li:before {
+            content: "→";
+            position: absolute;
+            left: 0;
+            color: #667eea;
+            font-weight: bold;
+            font-size: 28px;
+        }
+
+        .slide-number {
+            position: absolute;
+            bottom: 20px;
+            right: 40px;
+            font-size: 18px;
+            color: #999;
+        }
+
+        .controls {
+            position: fixed;
+            bottom: 40px;
+            left: 50%;
+            transform: translateX(-50%);
+            display: flex;
+            gap: 20px;
+            z-index: 1000;
+        }
+
+        .btn {
+            padding: 15px 30px;
+            font-size: 18px;
+            background: #667eea;
+            color: white;
+            border: none;
+            border-radius: 30px;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .btn:hover {
+            background: #764ba2;
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(118, 75, 162, 0.4);
+        }
+
+        .btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            box-shadow: none;
+        }
+
+        .grid-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-top: 20px;
+        }
+
+        .card {
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            padding: 25px;
+            border-radius: 15px;
+            box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+        }
+
+        .card h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 24px;
+        }
+
+        .highlight {
+            background: linear-gradient(120deg, #ffd89b 0%, #19547b 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            font-weight: bold;
+        }
+
+        .title-slide {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            text-align: center;
+            justify-content: center;
+            align-items: center;
+        }
+
+        .title-slide .slide-title {
+            color: white;
+            font-size: 64px;
+            margin-bottom: 20px;
+        }
+
+        .title-slide .slide-subtitle {
+            color: rgba(255,255,255,0.9);
+            font-size: 32px;
+        }
+
+        .icon {
+            font-size: 48px;
+            margin-bottom: 20px;
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div class="presentation">
+        <!-- Slide 1: Title -->
+        <div class="slide active title-slide">
+            <div>
+                <div class="icon">🏪</div>
+                <h1 class="slide-title">LE MAGASIN DU FUTUR</h1>
+                <p class="slide-subtitle">Vision 2050-2060</p>
+                <p style="margin-top: 40px; font-size: 24px;">Innovation, Technologie & Durabilité</p>
+            </div>
+        </div>
+
+        <!-- Slide 2: Introduction -->
+        <div class="slide">
+            <h1 class="slide-title">🎯 Introduction</h1>
+            <div class="slide-content">
+                <p style="font-size: 26px; margin-bottom: 30px; text-align: center;">
+                    <strong>Bienvenue dans le magasin de demain !</strong>
+                </p>
+                <ul>
+                    <li><strong>Contexte :</strong> L'évolution rapide des technologies et des attentes clients</li>
+                    <li><strong>Objectif :</strong> Créer une expérience d'achat immersive, personnalisée et durable</li>
+                    <li><strong>Vision :</strong> Un magasin intelligent qui anticipe les besoins et respecte la planète</li>
+                    <li><strong>Innovation :</strong> Fusion parfaite entre physique et digital</li>
+                </ul>
+            </div>
+            <div class="slide-number">2 / 10</div>
+        </div>
+
+        <!-- Slide 3: Étude du marché et des clients -->
+        <div class="slide">
+            <h1 class="slide-title">📊 Étude du Marché & Clients</h1>
+            <div class="slide-content">
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>🧠 Intelligence Artificielle</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Analyse prédictive des tendances</li>
+                            <li>Profilage comportemental en temps réel</li>
+                            <li>Segmentation dynamique des clients</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>📱 Données Biométriques</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Reconnaissance faciale pour personnalisation</li>
+                            <li>Analyse émotionnelle (mood tracking)</li>
+                            <li>Parcours client 100% tracé</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>🌐 Big Data</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Collecte multi-sources (IoT, réseaux sociaux)</li>
+                            <li>Prévisions de demande ultra-précises</li>
+                            <li>Adaptation instantanée aux tendances</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>🎯 Hyper-Personnalisation</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Offres individualisées en temps réel</li>
+                            <li>Recommandations contextuelles</li>
+                            <li>Expérience unique pour chaque client</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-number">3 / 10</div>
+        </div>
+
+        <!-- Slide 4: Assortiment et politique d'achat -->
+        <div class="slide">
+            <h1 class="slide-title">🛒 Assortiment & Politique d'Achat</h1>
+            <div class="slide-content">
+                <ul>
+                    <li><strong>🤖 Gestion Automatisée :</strong> IA qui optimise l'assortiment selon les données en temps réel</li>
+                    <li><strong>🌱 Produits Durables :</strong> 100% des produits éco-conçus, traçabilité blockchain complète</li>
+                    <li><strong>🏭 Production à la Demande :</strong> Fabrication locale et impression 3D pour réduire les stocks</li>
+                    <li><strong>🔄 Économie Circulaire :</strong> Programme de reprise, réparation et recyclage intégré</li>
+                    <li><strong>🌍 Sourcing Éthique :</strong> Partenariats directs avec producteurs locaux et équitables</li>
+                    <li><strong>📦 Assortiment Dynamique :</strong> Rotation automatique basée sur les préférences locales</li>
+                </ul>
+            </div>
+            <div class="slide-number">4 / 10</div>
+        </div>
+
+        <!-- Slide 5: Merchandising et expérience d'achat -->
+        <div class="slide">
+            <h1 class="slide-title">✨ Merchandising & Expérience</h1>
+            <div class="slide-content">
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>🥽 Réalité Augmentée/Virtuelle</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Essayage virtuel instantané</li>
+                            <li>Visualisation 3D des produits</li>
+                            <li>Showrooms virtuels illimités</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>🪞 Miroirs Intelligents</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Suggestions de style personnalisées</li>
+                            <li>Comparaison de looks en temps réel</li>
+                            <li>Partage social instantané</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>🎮 Gamification</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Chasse au trésor en magasin</li>
+                            <li>Récompenses et badges</li>
+                            <li>Expériences immersives ludiques</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>🛍️ Parcours Fluide</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Navigation guidée par hologrammes</li>
+                            <li>Paiement automatique sans caisse</li>
+                            <li>Zéro friction, zéro attente</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-number">5 / 10</div>
+        </div>
+
+        <!-- Slide 6: Logistique et gestion de stock -->
+        <div class="slide">
+            <h1 class="slide-title">📦 Logistique & Gestion de Stock</h1>
+            <div class="slide-content">
+                <ul>
+                    <li><strong>🤖 Robots Autonomes :</strong> Réapprovisionnement automatique des rayons 24/7</li>
+                    <li><strong>🚁 Drones de Livraison :</strong> Livraison express en moins de 30 minutes</li>
+                    <li><strong>📡 IoT & Capteurs :</strong> Suivi en temps réel de chaque produit (RFID, capteurs intelligents)</li>
+                    <li><strong>🧠 IA Prédictive :</strong> Anticipation des ruptures de stock et optimisation des commandes</li>
+                    <li><strong>🏢 Entrepôts Verticaux :</strong> Stockage automatisé haute densité dans le magasin</li>
+                    <li><strong>♻️ Logistique Verte :</strong> Véhicules électriques et hydrogène, emballages biodégradables</li>
+                </ul>
+            </div>
+            <div class="slide-number">6 / 10</div>
+        </div>
+
+        <!-- Slide 7: Relation et fidélisation client (CRM) -->
+        <div class="slide">
+            <h1 class="slide-title">💝 Relation Client & Fidélisation</h1>
+            <div class="slide-content">
+                <ul>
+                    <li><strong>🤝 CRM Intelligent :</strong> Historique complet et prédiction des besoins futurs</li>
+                    <li><strong>💬 Assistants Virtuels :</strong> Chatbots IA disponibles 24/7, conseillers holographiques en magasin</li>
+                    <li><strong>🎁 Programme de Fidélité Gamifié :</strong> Points, NFTs exclusifs, expériences VIP</li>
+                    <li><strong>📲 Application Omnicanale :</strong> Continuité parfaite entre online et offline</li>
+                    <li><strong>🎯 Hyper-Personnalisation :</strong> Offres sur-mesure basées sur l'IA et les préférences</li>
+                    <li><strong>🌟 Communauté Engagée :</strong> Événements exclusifs, co-création de produits</li>
+                </ul>
+            </div>
+            <div class="slide-number">7 / 10</div>
+        </div>
+
+        <!-- Slide 8: Communication & marketing digital -->
+        <div class="slide">
+            <h1 class="slide-title">📱 Communication & Marketing Digital</h1>
+            <div class="slide-content">
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>🎯 Marketing Prédictif</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Campagnes IA ultra-ciblées</li>
+                            <li>Publicité contextuelle en temps réel</li>
+                            <li>Optimisation automatique des budgets</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>🌐 Métavers & Web 3.0</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Magasin virtuel dans le métavers</li>
+                            <li>NFTs et produits digitaux exclusifs</li>
+                            <li>Événements immersifs virtuels</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>📺 Contenu Interactif</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Live shopping avec influenceurs IA</li>
+                            <li>Vidéos 360° et expériences AR</li>
+                            <li>Storytelling immersif</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>🎤 Influence & Communauté</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Ambassadeurs virtuels et réels</li>
+                            <li>UGC (contenu généré par utilisateurs)</li>
+                            <li>Social commerce intégré</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-number">8 / 10</div>
+        </div>
+
+        <!-- Slide 9: Technologies utilisées en magasin -->
+        <div class="slide">
+            <h1 class="slide-title">🚀 Technologies en Magasin</h1>
+            <div class="slide-content">
+                <ul>
+                    <li><strong>🧠 Intelligence Artificielle :</strong> Recommandations, gestion automatisée, analyse prédictive</li>
+                    <li><strong>🥽 AR/VR :</strong> Essayage virtuel, showrooms immersifs, navigation augmentée</li>
+                    <li><strong>🔗 Blockchain :</strong> Traçabilité produits, paiements sécurisés, programme de fidélité</li>
+                    <li><strong>📡 IoT :</strong> Capteurs intelligents, rayons connectés, gestion énergétique optimisée</li>
+                    <li><strong>🤖 Robotique :</strong> Assistants robots, réapprovisionnement automatique, nettoyage autonome</li>
+                    <li><strong>☁️ Cloud & Edge Computing :</strong> Traitement de données en temps réel, scalabilité infinie</li>
+                    <li><strong>🔐 Biométrie :</strong> Paiement par reconnaissance faciale, sécurité renforcée</li>
+                </ul>
+            </div>
+            <div class="slide-number">9 / 10</div>
+        </div>
+
+        <!-- Slide 10: RSE et développement durable -->
+        <div class="slide">
+            <h1 class="slide-title">🌍 RSE & Développement Durable</h1>
+            <div class="slide-content">
+                <div class="grid-2">
+                    <div class="card">
+                        <h3>♻️ Économie Circulaire</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Zéro déchet, recyclage intégral</li>
+                            <li>Réparation et reconditionnement</li>
+                            <li>Consigne et réutilisation</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>⚡ Énergie Verte</h3>
+                        <ul style="font-size: 18px;">
+                            <li>100% énergies renouvelables</li>
+                            <li>Panneaux solaires et éoliennes</li>
+                            <li>Bâtiment à énergie positive</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>🌱 Produits Responsables</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Sourcing local et bio</li>
+                            <li>Labels éthiques et transparence</li>
+                            <li>Emballages biodégradables</li>
+                        </ul>
+                    </div>
+                    <div class="card">
+                        <h3>🤝 Impact Social</h3>
+                        <ul style="font-size: 18px;">
+                            <li>Emploi local et formation</li>
+                            <li>Inclusion et diversité</li>
+                            <li>Soutien aux communautés</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+            <div class="slide-number">10 / 10</div>
+        </div>
+
+        <!-- Slide 11: Conclusion -->
+        <div class="slide title-slide">
+            <div>
+                <div class="icon">🎯</div>
+                <h1 class="slide-title">Conclusion</h1>
+                <p class="slide-subtitle">Le Magasin du Futur est...</p>
+                <div style="margin-top: 40px; font-size: 24px; line-height: 2;">
+                    <p>✨ <strong>Intelligent</strong> - Piloté par l'IA et les données</p>
+                    <p>🎯 <strong>Personnalisé</strong> - Expérience unique pour chaque client</p>
+                    <p>🌍 <strong>Durable</strong> - Respectueux de la planète</p>
+                    <p>🚀 <strong>Innovant</strong> - Technologies de pointe</p>
+                </div>
+            </div>
+            <div class="slide-number">11 / 11</div>
+        </div>
+    </div>
+
+    <div class="controls">
+        <button class="btn" id="prevBtn" onclick="changeSlide(-1)">← Précédent</button>
+        <button class="btn" id="nextBtn" onclick="changeSlide(1)">Suivant →</button>
+    </div>
+
+    <script>
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.slide');
+        const totalSlides = slides.length;
+
+        function showSlide(n) {
+            slides[currentSlide].classList.remove('active');
+            currentSlide = (n + totalSlides) % totalSlides;
+            slides[currentSlide].classList.add('active');
+            
+            document.getElementById('prevBtn').disabled = currentSlide === 0;
+            document.getElementById('nextBtn').disabled = currentSlide === totalSlides - 1;
+        }
+
+        function changeSlide(direction) {
+            showSlide(currentSlide + direction);
+        }
+
+        document.addEventListener('keydown', (e) => {
+            if (e.key === 'ArrowLeft') changeSlide(-1);
+            if (e.key === 'ArrowRight') changeSlide(1);
+        });
+
+        showSlide(0);
+    </script>
+</body>
+</html>
